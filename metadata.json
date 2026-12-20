@@ -1,0 +1,6 @@
+{
+  "name": "NEETVERSE",
+  "description": "Precision NEET-UG medical entrance preparation workspace with dashboard, timed mock quizzes, flashcards, focus timer, revision notes, analytics, and subscription plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
